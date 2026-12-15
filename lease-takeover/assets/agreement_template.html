@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lease Takeover Agreement (Interim) – {{STREET_AND_UNIT}}</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.75in 0.75in 0.8in 0.75in;
+    @bottom-center { content: counter(page); font-family: "Book Antiqua", Palatino, "Palatino Linotype", Georgia, serif; font-size: 9pt; }
+    @bottom-right { content: "Initials: ______  ______"; font-family: Helvetica, Arial, sans-serif; font-size: 7.5pt; color: #555; }
+  }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Book Antiqua", Palatino, "Palatino Linotype", Georgia, serif; font-size: 10pt; line-height: 1.38; color: #111; margin: 0; }
+  .letterhead { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid #ccc; padding-bottom: 8px; margin-bottom: 18px; }
+  .letterhead .left .name { font-family: Helvetica, Arial, sans-serif; font-size: 15pt; }
+  .letterhead .left .addr { font-family: Helvetica, Arial, sans-serif; font-size: 8pt; color: #333; margin-top: 4px; line-height: 1.4; }
+  .letterhead .right { font-family: Helvetica, Arial, sans-serif; font-size: 8pt; color: #333; text-align: right; line-height: 1.4; }
+  .doc-title { font-family: Helvetica, Arial, sans-serif; font-size: 20pt; font-weight: normal; margin: 6px 0 2px; }
+  .doc-sub { font-family: Helvetica, Arial, sans-serif; font-size: 9pt; color: #444; margin-bottom: 14px; letter-spacing: 0.04em; }
+  h1 { font-family: Helvetica, Arial, sans-serif; font-weight: normal; font-size: 17pt; margin: 22px 0 8px; break-after: avoid; page-break-after: avoid; }
+  h1 + h2 { break-before: avoid; }
+  h2 { font-family: Helvetica, Arial, sans-serif; font-weight: normal; font-size: 9.5pt; letter-spacing: 0.12em; text-transform: uppercase; margin: 16px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #ddd; break-after: avoid; }
+  p { margin: 0 0 7px; text-align: justify; }
+  ul, ol { margin: 0 0 7px; padding-left: 22px; }
+  li { margin-bottom: 3px; text-align: justify; }
+  .indent { margin-left: 140px; font-weight: bold; line-height: 1.7; margin-bottom: 8px; }
+  table.charges { border-collapse: collapse; width: 100%; margin: 6px 0 8px; font-size: 9.5pt; }
+  table.charges th, table.charges td { border: 1px solid #bbb; padding: 5px 7px; text-align: left; vertical-align: top; }
+  table.charges th { font-family: Helvetica, Arial, sans-serif; font-weight: normal; font-size: 8.5pt; letter-spacing: 0.08em; text-transform: uppercase; background: #f2f2f2; }
+  table.charges td.amt { white-space: nowrap; width: 1%; }
+  .blank { display: inline-block; border-bottom: 1px solid #111; min-width: 120px; }
+  .initials { margin: 14px 0 6px; break-inside: avoid; }
+  .initials p { margin-bottom: 12px; }
+  .initials .row { display: flex; gap: 70px; }
+  .initials .box { font-family: Helvetica, Arial, sans-serif; }
+  .initials .box .line { font-size: 16pt; }
+  .initials .box .line span { display: inline-block; width: 120px; border-bottom: 1px solid #111; margin-left: 2px; }
+  .initials .box .who { font-size: 8pt; margin-left: 18px; margin-top: 2px; }
+  .sig { break-inside: avoid; margin-top: 10px; }
+  .sig .block { display: flex; gap: 40px; margin-top: 18px; }
+  .sig .col { flex: 1; font-family: Helvetica, Arial, sans-serif; font-size: 8.5pt; }
+  .sig .col .role { letter-spacing: 0.12em; text-transform: uppercase; font-size: 8.5pt; margin-bottom: 26px; }
+  .sig .field { border-bottom: 1px solid #111; height: 26px; margin-bottom: 3px; font-family: "Book Antiqua", Palatino, Georgia, serif; font-size: 10.5pt; display: flex; align-items: flex-end; padding-bottom: 2px; }
+  .sig .label { color: #444; margin-bottom: 14px; }
+  .page-break { break-before: page; }
+</style>
+</head>
+<body>
+
+<div class="letterhead">
+  <div class="left">
+    <div class="name">Lease Takeover Agreement</div>
+    <div class="addr">{{BUILDING_NAME}} • {{STREET_AND_UNIT}} • {{CITY_STATE_ZIP}}</div>
+  </div>
+  <div class="right">Between {{CURRENT_TENANT_NAME}} and {{INCOMING_TENANT_NAME}}<br>Interim agreement pending landlord paperwork</div>
+</div>
+
+<h1>1. Parties and Premises</h1>
+
+<h2>1.1 Identification of Parties and Premises</h2>
+<p>This Lease Takeover Agreement (the “Agreement”), dated for reference purposes {{AGREEMENT_DATE}}, is made between <b>{{CURRENT_TENANT_NAME}}</b> (“Current Tenant”), telephone {{CURRENT_TENANT_PHONE}}, email {{CURRENT_TENANT_EMAIL}}, and <b>{{INCOMING_TENANT_NAME}}</b> (“Incoming Tenant”), telephone {{INCOMING_TENANT_PHONE}}, email {{INCOMING_TENANT_EMAIL}}. The Current Tenant and the Incoming Tenant are each a “Party” and together the “Parties.”</p>
+<p>This Agreement concerns the following premises:</p>
+<div class="indent">{{BUILDING_NAME}}<br>{{STREET_AND_UNIT}}<br>{{CITY_STATE_ZIP}}</div>
+<p>(hereinafter called “{{PREMISES_SHORT}}”), consisting of {{PREMISES_DESCRIPTION}}.</p>
+
+<h2>1.2 The Lease</h2>
+<p>The Current Tenant is the lessee of {{PREMISES_SHORT}} under a Residential Lease Agreement with {{LANDLORD_ENTITY}} (“Landlord”), signed on {{LEASE_SIGNED_DATE}}, for a term commencing on {{LEASE_START_DATE}} and continuing through {{LEASE_END_DATE}} (the “Lease”). Unless stated otherwise, terms used in this Agreement have the same meaning as in the Lease.</p>
+
+<h2>1.3 Purpose of this Agreement</h2>
+<p>This Agreement sets out the binding terms between the Parties until the Landlord completes the lease takeover, by which the Incoming Tenant becomes the lessee of {{PREMISES_SHORT}} and the Current Tenant is removed from the Lease (the “Official Takeover”). It does not replace or modify the Lease, and it does not bind the Landlord.</p>
+
+<div class="initials">
+  <p>By initialing below, each Party acknowledges and agrees to the terms in Section 1.</p>
+  <div class="row">
+    <div class="box"><div class="line">X<span></span></div><div class="who">{{CURRENT_TENANT_NAME}}</div></div>
+    <div class="box"><div class="line">X<span></span></div><div class="who">{{INCOMING_TENANT_NAME}}</div></div>
+  </div>
+</div>
+
+<h1>2. Takeover Terms</h1>
+
+<h2>2.1 Commitment to Take Over</h2>
+<p>The Incoming Tenant agrees to take over the Lease for {{PREMISES_SHORT}} for the period from {{TAKEOVER_START_DATE}} through {{LEASE_END_DATE}}. The Incoming Tenant shall complete and sign the Landlord’s takeover application and paperwork within five (5) days of receiving it. The Current Tenant shall sign the Landlord’s form removing the Current Tenant from the Lease at the same time. The Parties intend that the Current Tenant’s Lease for {{PREMISES_SHORT}} ends as soon as the Incoming Tenant enters the Lease.</p>
+
+<h2>2.2 Early Move-In and Responsibility Dates</h2>
+<ul>
+  <li>The Incoming Tenant may move into {{PREMISES_SHORT}} early in <b>{{EARLY_MOVE_IN_WINDOW}}</b>, free of charge. The exact move-in date may be changed by written agreement of both Parties, but shall be <b>no later than {{TAKEOVER_START_DATE}}</b>.</li>
+  <li>The Current Tenant shall pay all charges under the Lease through <b>{{CURRENT_TENANT_LAST_DAY}}</b>.</li>
+  <li>The Incoming Tenant shall pay all charges for {{PREMISES_SHORT}} beginning <b>{{TAKEOVER_START_DATE}}</b>.</li>
+</ul>
+
+<h2>2.3 Monthly Charges</h2>
+<p>Beginning {{TAKEOVER_START_DATE}}, the Incoming Tenant shall pay the following monthly charges for {{PREMISES_SHORT}}:</p>
+<table class="charges">
+  <tr><th>Item</th><th>Amount</th></tr>
+  <tr><td>Rent</td><td class="amt">{{MONTHLY_RENT}}</td></tr>
+  <tr><td>{{FEE_DESCRIPTION}}</td><td class="amt">{{FEE_AMOUNT}}</td></tr>
+  <tr><td>Required insurance under the Lease’s Required Insurance Addendum: the Incoming Tenant’s own renters insurance policy with at least {{INSURANCE_MIN_LIABILITY}} liability coverage, or the Landlord’s insurance charge as billed</td><td class="amt">{{INSURANCE_AMOUNT}}</td></tr>
+</table>
+<p>Any other monthly charge billed by the Landlord for {{PREMISES_SHORT}} for any period beginning {{TAKEOVER_START_DATE}}, including insurance or service fees, shall be paid by the Incoming Tenant.</p>
+
+<h2>2.4 Interim Payment and Sublease</h2>
+<p>If the Official Takeover has not been completed by {{TAKEOVER_START_DATE}}, the following terms apply until it is completed:</p>
+<ul>
+  <li>This Agreement shall operate as a sublease of {{PREMISES_SHORT}}, as permitted by the written approval dated {{APPROVAL_DATE}} from {{APPROVER}}.</li>
+  <li>The Incoming Tenant shall pay the monthly charges in Section 2.3 to the Current Tenant, in advance, on or before the <b>first (1st) day of each month</b>, by Zelle or another method agreed in writing.</li>
+  <li>The Current Tenant shall pay the Landlord on time and shall provide the Incoming Tenant with a record of each payment.</li>
+  <li>If the Incoming Tenant pays after the third (3rd) day of the month and the Landlord assesses a late charge ({{LATE_FEE_TERMS}} under the Lease), the Incoming Tenant shall pay that late charge.</li>
+  <li>If the Landlord does not approve the Official Takeover for a reason not caused by either Party, the sublease shall continue through {{LEASE_END_DATE}} unless both Parties agree otherwise in writing.</li>
+</ul>
+
+<h2>2.5 Deposit</h2>
+<ul>
+  <li>Upon signing this Agreement, the Incoming Tenant shall pay the Current Tenant <b>{{DEPOSIT_AMOUNT}}</b>.</li>
+  <li>This amount corresponds to the Current Tenant’s {{DEPOSIT_AMOUNT}} security deposit held by the Landlord, which remains with the Lease and passes to the Incoming Tenant with the Official Takeover. Upon completion of the Official Takeover, the Current Tenant shall retain the {{DEPOSIT_AMOUNT}}, and the security deposit held by the Landlord shall belong to the Incoming Tenant.</li>
+  <li>Until the Official Takeover is completed, the {{DEPOSIT_AMOUNT}} shall also serve as a deposit securing the Incoming Tenant’s obligations under this Agreement (see Section 3.2).</li>
+  <li>If the Landlord refunds the {{DEPOSIT_AMOUNT}} security deposit to the Current Tenant instead of keeping it with the Lease, the Current Tenant shall return the Incoming Tenant’s {{DEPOSIT_AMOUNT}} within twenty-one (21) days of receiving the refund.</li>
+</ul>
+
+<h2>2.6 Transfer of Responsibility and Indemnification</h2>
+<p>Beginning <b>{{TAKEOVER_START_DATE}}</b>, the Incoming Tenant assumes all responsibility for {{PREMISES_SHORT}} under the Lease, including rent, fees, utilities, damage and any other claims, and the Current Tenant shall have no further responsibility for {{PREMISES_SHORT}}. If the Landlord or any other person makes a claim against the Current Tenant relating to {{PREMISES_SHORT}} for any period beginning {{TAKEOVER_START_DATE}}, the Incoming Tenant shall pay that claim and shall reimburse the Current Tenant for any amount the Current Tenant pays, including reasonable costs. The Incoming Tenant shall cooperate so that the Landlord formally releases the Current Tenant from the Lease effective {{CURRENT_TENANT_LAST_DAY}} or, if the Official Takeover is completed later, upon its completion.</p>
+
+<div class="initials">
+  <p>By initialing below, each Party acknowledges and agrees to the terms in Section 2.</p>
+  <div class="row">
+    <div class="box"><div class="line">X<span></span></div><div class="who">{{CURRENT_TENANT_NAME}}</div></div>
+    <div class="box"><div class="line">X<span></span></div><div class="who">{{INCOMING_TENANT_NAME}}</div></div>
+  </div>
+</div>
+
+<h1>3. Condition, Withdrawal and General Provisions</h1>
+
+<h2>3.1 Condition of {{PREMISES_SHORT}}</h2>
+<p>The Incoming Tenant accepts {{PREMISES_SHORT}} and its private bathroom in their “as-is” condition on the move-in date. After the move-in date, the Current Tenant shall have no responsibility for any damage to, or the condition of, {{PREMISES_SHORT}}, and the Incoming Tenant shall make no claim against the Current Tenant for it.</p>
+
+<h2>3.2 Withdrawal by the Incoming Tenant</h2>
+<p>The Parties enter into this Agreement in good faith and expect to complete the Official Takeover. If the Incoming Tenant nevertheless withdraws before the Official Takeover is completed, the Parties shall cooperate in good faith to find a replacement tenant for {{PREMISES_SHORT}} as quickly as possible, and the Incoming Tenant’s responsibility under this Section shall end once a replacement takes over {{PREMISES_SHORT}}. The {{DEPOSIT_AMOUNT}} paid by the Incoming Tenant under Section 2.5 shall first be applied to rent and costs caused by the withdrawal, and any remainder shall be returned, with an itemized statement, within twenty-one (21) days. If those amounts exceed {{DEPOSIT_AMOUNT}}, the Incoming Tenant shall remain responsible for the difference.</p>
+
+<h2>3.3 Compliance with the Lease and Building Rules</h2>
+<p>While occupying {{PREMISES_SHORT}}, the Incoming Tenant shall comply with every term of the Lease and with the rules and regulations of {{BUILDING_NAME}}.</p>
+
+<h2>3.4 Termination of this Agreement</h2>
+<p>This Agreement shall terminate upon the earlier of (a) completion of the Official Takeover, or (b) {{LEASE_END_DATE}}. Sections 2.5, 2.6, 3.1 and 3.2 shall survive termination until all amounts under them are settled.</p>
+
+<h2>3.5 General Provisions</h2>
+<ul>
+  <li><b>Amendments.</b> This Agreement may be changed only in writing agreed by both Parties. Messages exchanged by text message, social-media messaging or email are considered writing.</li>
+  <li><b>Entire Agreement.</b> This Agreement is the entire agreement between the Parties on its subject and replaces any earlier oral understandings.</li>
+  <li><b>Severability.</b> If any provision of this Agreement is found invalid, the remaining provisions shall remain in effect.</li>
+  <li><b>Governing Law.</b> This Agreement is governed by the laws of the State of {{GOVERNING_STATE}}.</li>
+  <li><b>Signatures.</b> This Agreement may be signed electronically and in counterparts. Electronic signatures and signed copies have the same effect as originals.</li>
+</ul>
+
+<div class="sig">
+  <h1>4. Signatures</h1>
+  <p>By signing below, the Parties agree to every term of this Agreement. Each Party shall keep one fully signed copy.</p>
+  <div class="block">
+    <div class="col">
+      <div class="role">Current Tenant</div>
+      <div class="field"></div><div class="label">Signature</div>
+      <div class="field">{{CURRENT_TENANT_NAME}}</div><div class="label">Printed name</div>
+      <div class="field"></div><div class="label">Date</div>
+    </div>
+    <div class="col">
+      <div class="role">Incoming Tenant</div>
+      <div class="field"></div><div class="label">Signature</div>
+      <div class="field">{{INCOMING_TENANT_NAME}}</div><div class="label">Printed name</div>
+      <div class="field"></div><div class="label">Date</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
